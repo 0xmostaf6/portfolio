@@ -4,6 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests" />
 <meta name="description" content="Mostafa Ahmed (0xmostaf6) — SOC Analyst specializing in DFIR and threat hunting. Splunk, ELK, FortiSIEM, Cortex XDR, Wazuh, QRadar, Microsoft Sentinel." />
 <link rel="icon" href="data:," />
 <title>Mostafa Ahmed — SOC Analyst | DFIR &amp; Threat Hunting</title>
@@ -199,6 +200,26 @@
   .lab .go:hover{text-decoration:none; gap:11px}
   .lab .go{transition:gap .15s ease}
 
+
+  .gitbook-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 16px;margin:38px 0 6px}
+  .gitbook-head h3{font-size:1.3rem;margin:0}
+  .gitbook-head .total{font-family:"JetBrains Mono",monospace;font-size:.82rem;color:var(--green);border:1px solid rgba(52,211,153,.4);background:rgba(52,211,153,.08);padding:5px 12px;border-radius:999px}
+  .gitbook-sub{color:var(--muted);margin:0 0 22px;max-width:46em}
+  .gitbook-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .gb-card{display:flex;flex-direction:column}
+  .gb-card.wide{grid-column:1/-1}
+  .gb-top{display:flex;align-items:flex-start;gap:14px}
+  .gb-count{flex:none;text-align:center;border:1px solid var(--line2);border-radius:12px;padding:8px 0;width:62px;background:rgba(3,8,18,.55)}
+  .gb-count b{display:block;font-size:1.35rem;line-height:1.1;color:var(--cyan)}
+  .gb-count span{font-size:.68rem;color:var(--faint);text-transform:uppercase;letter-spacing:.1em}
+  .gb-card h4{margin:2px 0 4px;font-size:1.12rem}
+  .gb-card .gb-desc{color:var(--muted);font-size:.94rem;margin:0}
+  .gb-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px;flex:1;align-content:flex-start}
+  .gb-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:18px}
+  .gb-links a{font-weight:600;display:inline-flex;align-items:center;gap:7px;min-height:36px}
+  .phone-row{margin-top:12px}
+  @media (max-width:720px){.gitbook-grid{grid-template-columns:1fr}}
+
   /* articles */
   .articles{display:grid; grid-template-columns:1fr 1fr; gap:14px}
   .article{display:flex; gap:16px; align-items:flex-start; padding:18px 20px; color:inherit;
@@ -335,6 +356,7 @@
         <div class="hero-meta">
           <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>Giza, Egypt</span>
           <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:mostafaahmedmostafa669@gmail.com">mostafaahmedmostafa669@gmail.com</a></span>
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9Z"/></svg><a href="tel:+201098806581">+20 109 880 6581</a></span>
         </div>
         <div class="actions">
           <a class="btn primary" href="#experience">View experience
@@ -351,6 +373,10 @@
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></a>
           <a href="mailto:mostafaahmedmostafa669@gmail.com" aria-label="Send email">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+          <a href="tel:+201098806581" aria-label="Call Mostafa Ahmed">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9Z"/></svg></a>
+          <a href="https://wa.me/201098806581" target="_blank" rel="noopener" aria-label="Message on WhatsApp">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.64-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.79h-.01a9.77 9.77 0 0 1-4.98-1.37l-.36-.21-3.7.97.99-3.6-.23-.37a9.77 9.77 0 1 1 8.29 4.58Zm0-21.58C5.5.21.16 5.54.16 12.1c0 2.1.55 4.15 1.59 5.95L.06 24l6.1-1.6a11.85 11.85 0 0 0 5.87 1.5h.01c6.55 0 11.89-5.33 11.89-11.89C23.93 5.54 18.59.21 12.04.21Z"/></svg></a>
         </div>
       </div>
 
@@ -537,6 +563,41 @@
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
       </div>
     </div>
+
+    <div class="gitbook-head"><h3>Inside the GitBook</h3><span class="total">54 labs &amp; topics documented</span></div>
+    <p class="gitbook-sub">The full contents of <a href="https://0xmostafa.gitbook.io/0xmostaf6/" target="_blank" rel="noopener">0xmostafa.gitbook.io/0xmostaf6</a>, indexed in the <a href="https://github.com/0xmostaf6/soc-dfir-labs" target="_blank" rel="noopener">soc-dfir-labs</a> repository — from building a home SOC to investigating real-world breach scenarios.</p>
+    <div class="gitbook-grid">
+      <div class="card gb-card">
+        <div class="gb-top"><span class="gb-count"><b>10</b><span>labs</span></span>
+        <div><h4>SOC Home Lab</h4><p class="gb-desc">Building a complete home SOC from scratch — SIEM deployment, endpoint telemetry, and adversary emulation.</p></div></div>
+        <div class="gb-tags"><span class="tag">Splunk</span><span class="tag">Sysmon</span><span class="tag">ELK Stack</span><span class="tag">Kibana HTTPS</span><span class="tag">Fleet Server</span><span class="tag">Winlogbeat</span><span class="tag">Dataset onboarding</span><span class="tag">CALDERA</span><span class="tag">Wazuh</span><span class="tag">IBM QRadar</span></div>
+        <div class="gb-links"><a href="https://0xmostafa.gitbook.io/0xmostaf6/" target="_blank" rel="noopener">Read on GitBook <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a href="https://github.com/0xmostaf6/soc-dfir-labs" target="_blank" rel="noopener">GitHub index <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+      </div>
+      <div class="card gb-card">
+        <div class="gb-top"><span class="gb-count"><b>15</b><span>labs</span></span>
+        <div><h4>eCIR Labs</h4><p class="gb-desc">Incident-response practice for the eCIR: log analysis, forensic acquisition, memory hunting, and file analysis.</p></div></div>
+        <div class="gb-tags"><span class="tag">Log analysis</span><span class="tag">ELK</span><span class="tag">Sysmon</span><span class="tag">Windows events</span><span class="tag">Wireshark</span><span class="tag">Network carving</span><span class="tag">Network scans</span><span class="tag">Acquisition</span><span class="tag">Memory hunting</span><span class="tag">File analysis</span><span class="tag">PDF analysis</span><span class="tag">PE analysis</span><span class="tag">Registry analysis</span></div>
+        <div class="gb-links"><a href="https://0xmostafa.gitbook.io/0xmostaf6/" target="_blank" rel="noopener">Read on GitBook <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a href="https://github.com/0xmostaf6/soc-dfir-labs" target="_blank" rel="noopener">GitHub index <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+      </div>
+      <div class="card gb-card wide">
+        <div class="gb-top"><span class="gb-count"><b>16</b><span>labs</span></span>
+        <div><h4>CyberDefenders Labs</h4><p class="gb-desc">Blue-team investigation scenarios — ransomware, Kerberos abuse, cloud breaches, and SOC challenges.</p></div></div>
+        <div class="gb-tags"><span class="tag">HireMe</span><span class="tag">REvil</span><span class="tag">GoldenSpray</span><span class="tag">Volatility Traces</span><span class="tag">Kerberoasted</span><span class="tag">NerisBot</span><span class="tag">ShadowRoast</span><span class="tag">ElasticCase</span><span class="tag">JetBrains</span><span class="tag">Black Basta</span><span class="tag">RetailBreach</span><span class="tag">AWSRaid</span><span class="tag">XXE Infiltration</span><span class="tag">AzureHunt</span><span class="tag">Andromeda Bot</span><span class="tag">Boss Of The SOC v1</span></div>
+        <div class="gb-links"><a href="https://0xmostafa.gitbook.io/0xmostaf6/" target="_blank" rel="noopener">Read on GitBook <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a href="https://github.com/0xmostaf6/soc-dfir-labs" target="_blank" rel="noopener">GitHub index <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+      </div>
+      <div class="card gb-card">
+        <div class="gb-top"><span class="gb-count"><b>10</b><span>labs</span></span>
+        <div><h4>eCTHP Labs</h4><p class="gb-desc">Threat-hunting practice for the eCTHP: MITRE ATT&amp;CK-driven hunts across network and SIEM data.</p></div></div>
+        <div class="gb-tags"><span class="tag">MITRE ATT&amp;CK</span><span class="tag">Wireshark</span><span class="tag">tcpdump</span><span class="tag">Malicious traffic analysis</span><span class="tag">Splunk threat hunting</span><span class="tag">ELK threat hunting</span></div>
+        <div class="gb-links"><a href="https://0xmostafa.gitbook.io/0xmostaf6/" target="_blank" rel="noopener">Read on GitBook <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a href="https://github.com/0xmostaf6/soc-dfir-labs" target="_blank" rel="noopener">GitHub index <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+      </div>
+      <div class="card gb-card">
+        <div class="gb-top"><span class="gb-count"><b>3</b><span>topics</span></span>
+        <div><h4>Identity Security</h4><p class="gb-desc">How modern identity attacks work — tokens, managed identities, and hybrid identity sync.</p></div></div>
+        <div class="gb-tags"><span class="tag">Primary Refresh Token</span><span class="tag">Managed Identity</span><span class="tag">Microsoft Entra Connect</span></div>
+        <div class="gb-links"><a href="https://0xmostafa.gitbook.io/0xmostaf6/" target="_blank" rel="noopener">Read on GitBook <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a href="https://github.com/0xmostaf6/soc-dfir-labs" target="_blank" rel="noopener">GitHub index <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+      </div>
+    </div>
   </section>
 
   <!-- ARTICLES -->
@@ -614,6 +675,8 @@
       <p>I'm looking for SOC Analyst, DFIR, and threat-hunting opportunities in Egypt, remote, or the Gulf. If your team needs an analyst who hunts proactively and documents everything — my inbox is open.</p>
       <div class="actions">
         <a class="btn primary" href="mailto:mostafaahmedmostafa669@gmail.com?subject=SOC%20Analyst%20Opportunity">Email me</a>
+        <a class="btn" href="tel:+201098806581">Call +20 109 880 6581</a>
+        <a class="btn" href="https://wa.me/201098806581" target="_blank" rel="noopener">WhatsApp</a>
         <a class="btn" href="https://github.com/0xmostaf6" target="_blank" rel="noopener">GitHub</a>
         <a class="btn" href="https://medium.com/@mostafaahmedmostafa669" target="_blank" rel="noopener">Medium</a>
       </div>
@@ -621,6 +684,12 @@
         <span class="email-row">
           <span class="addr">mostafaahmedmostafa669@gmail.com</span>
           <button class="copy-btn" id="copyEmail" type="button">Copy</button>
+        </span>
+      </div>
+      <div>
+        <span class="email-row phone-row">
+          <a class="addr" href="tel:+201098806581">+20 109 880 6581</a>
+          <a class="copy-btn" href="https://wa.me/201098806581" target="_blank" rel="noopener">WhatsApp</a>
         </span>
       </div>
     </section>
@@ -634,7 +703,7 @@
       <a href="#certifications">Certifications</a><a href="#labs">Labs</a><a href="#articles">Articles</a><a href="#contact">Contact</a>
     </nav>
     <p><span class="mono">0xmostaf6</span> · Mostafa Ahmed — SOC Analyst | DFIR &amp; Threat Hunting<br>
-    <span class="mono">0xmostafa.online</span> · Giza, Egypt</p>
+    <span class="mono">0xmostafa.online</span> · Giza, Egypt · <a href="tel:+201098806581">+20 109 880 6581</a></p>
   </div>
 </footer>
 
